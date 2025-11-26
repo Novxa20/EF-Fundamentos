@@ -1,0 +1,13 @@
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\bin\Debug\net48\Supermercado.exe.config
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\bin\Debug\net48\Supermercado.exe
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\bin\Debug\net48\Supermercado.pdb
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.csproj.AssemblyReference.cache
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.AssemblyInfoInputs.cache
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.AssemblyInfo.cs
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.csproj.CoreCompileInputs.cache
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.exe
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.pdb
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.exe.config
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.FormPrincipal.resources
+C:\Users\novoa\OneDrive\Documentos\Supermercado_PROYECTO_COMPLETO_FUNCIONAL\Supermercado\obj\Debug\net48\Supermercado.csproj.GenerateResource.cache
